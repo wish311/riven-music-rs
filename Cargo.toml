@@ -1,0 +1,162 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/riven-core",
+    "crates/riven-vfs",
+    "crates/riven-db",
+    "crates/riven-api",
+    "crates/riven-queue",
+    "crates/riven-rank",
+    "crates/riven-app",
+    "crates/plugin-tmdb",
+    "crates/plugin-musicbrainz",
+    "crates/plugin-tvdb",
+    "crates/plugin-comet",
+    "crates/plugin-torrentio",
+    "crates/plugin-aiostreams",
+    "crates/plugin-stremthru",
+    "crates/plugin-plex",
+    "crates/plugin-seerr",
+    "crates/plugin-listrr",
+    "crates/plugin-mdblist",
+    "crates/plugin-subdl",
+    "crates/plugin-notifications",
+    "crates/plugin-emby-jellyfin",
+    "crates/plugin-calendar",
+    "crates/plugin-trakt",
+    "crates/plugin-dashboard",
+    "crates/plugin-newznab",
+    "crates/plugin-usenet",
+    "crates/riven-usenet",
+]
+
+[workspace.package]
+edition = "2024"
+
+[workspace.dependencies]
+# Async runtime
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time", "net", "signal", "io-util"] }
+
+# Data parallelism
+rayon = "1"
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# HTTP client
+reqwest = { version = "0.13", features = ["json", "rustls", "stream", "query", "hickory-dns"], default-features = false }
+hyper = { version = "1", default-features = false }
+
+# Database
+sqlx = { version = "0.8", features = ["runtime-tokio", "tls-rustls-aws-lc-rs", "postgres", "chrono", "json", "migrate"] }
+
+# GraphQL
+async-graphql = { version = "7", features = ["chrono", "boxed-trait"] }
+async-graphql-axum = "7"
+
+# Web framework
+axum = { version = "0.8", features = ["json"] }
+tower-http = { version = "0.6", features = ["cors"] }
+
+# Redis
+redis = { version = "1", features = ["tokio-comp", "connection-manager"] }
+
+# Job queue
+apalis = { version = "1.0.0-rc.9", features = ["limit"] }
+apalis-redis = { version = "1.0.0-rc.8" }
+apalis-board-api = { version = "1.0.0-rc.8", features = ["axum", "ui"] }
+
+# FUSE
+fuser = "0.17"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+tracing-appender = "0.2"
+
+
+tracing-opentelemetry = "0.32"
+opentelemetry = "0.31"
+opentelemetry_sdk = { version = "0.31", features = ["rt-tokio"] }
+opentelemetry-otlp = { version = "0.31", features = ["grpc-tonic", "trace"] }
+sentry = { version = "0.48", default-features = false, features = ["backtrace", "contexts", "panic", "tracing", "reqwest", "rustls", "anyhow"] }
+
+# Error handling
+anyhow = "1"
+thiserror = "2"
+
+# Config
+figment = { version = "0.10", features = ["env"] }
+
+# Utilities
+chrono = { version = "0.4", features = ["serde"] }
+chrono-tz = { version = "0.10", features = ["serde"] }
+regex = "1"
+strsim = "0.11"
+lru = "0.18"
+async-trait = "0.1"
+futures = "0.3"
+parking_lot = "0.12"
+dashmap = "6"
+inventory = "0.3"
+libc = "0.2"
+bytes = "1"
+tokio-util = { version = "0.7", features = ["io"] }
+ulid = "1"
+hmac = "0.13"
+sha2 = "0.11"
+hex = "0.4"
+pbkdf2 = { version = "0.13", default-features = false, features = ["hmac"] }
+aes = "0.9"
+cbc = "0.2"
+
+[workspace.lints.clippy]
+# Don't Panic - prevent panics from unwraps. (Removed: indexing_slicing,
+# string_slice, panic, panic_in_result_fn — caused regressions in parser
+# code and test code where the lints misfire.)
+todo = "warn"
+unimplemented = "warn"
+unreachable = "warn"
+get_unwrap = "warn"
+unwrap_in_result = "warn"
+unchecked_time_subtraction = "warn"
+
+# Don't Fail Silently - prevent dropped futures and swallowed errors.
+# (Removed: assertions_on_result_states — minor test ergonomics regression.)
+let_underscore_future = "warn"
+let_underscore_must_use = "warn"
+unused_result_ok = "warn"
+map_err_ignore = "warn"
+
+# Don't Do Bad Async Stuff - prevent deadlocks and concurrency bugs
+await_holding_lock = "warn"
+await_holding_refcell_ref = "warn"
+if_let_mutex = "warn"  # only relevant on editions before 2024
+large_futures = "warn"
+
+# Don't Do Unsafe Things with Memory
+mem_forget = "warn"
+undocumented_unsafe_blocks = "warn"
+multiple_unsafe_ops_per_block = "warn"
+unnecessary_safety_doc = "warn"
+unnecessary_safety_comment = "warn"
+
+# Don't Do Potentially Incorrect Things with Numbers.
+# (Removed: float_cmp, float_cmp_const — wrong for deterministic test values.)
+lossy_float_literal = "warn"
+cast_sign_loss = "warn"
+invalid_upcast_comparisons = "warn"
+
+# Don't Do Bad Things That are Easy to Avoid
+rc_mutex = "warn"
+debug_assert_with_mut_call = "warn"
+iter_not_returning_iterator = "warn"
+expl_impl_clone_on_copy = "warn"
+infallible_try_from = "warn"
+dbg_macro = "warn"
+
+# Don't `allow` Your Way Around These Lints - every suppression must be
+# a deliberate #[expect(..., reason = "…")] rather than a silent #[allow]
+allow_attributes = "warn"
+allow_attributes_without_reason = "warn"

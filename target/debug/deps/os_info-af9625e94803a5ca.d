@@ -1,0 +1,11 @@
+C:\Users\wish3\Documents\Claude\Projects\riven-music\riven-backend\target\debug\deps\os_info-af9625e94803a5ca.d: C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\lib.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\mod.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\winapi.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\bitness.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\info.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\os_type.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\version.rs
+
+C:\Users\wish3\Documents\Claude\Projects\riven-music\riven-backend\target\debug\deps\libos_info-af9625e94803a5ca.rmeta: C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\lib.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\mod.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\winapi.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\bitness.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\info.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\os_type.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\version.rs
+
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\lib.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\mod.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\winapi.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\bitness.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\info.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\os_type.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\version.rs:

@@ -1,0 +1,13 @@
+C:\Users\wish3\Documents\Claude\Projects\riven-music\riven-backend\target\debug\deps\tracing_opentelemetry-4bb906cdafb67e6c.d: C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\lib.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\metrics.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\layer.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\layer\filtered.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\otel_context.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\span_ext.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\stack.rs
+
+C:\Users\wish3\Documents\Claude\Projects\riven-music\riven-backend\target\debug\deps\libtracing_opentelemetry-4bb906cdafb67e6c.rmeta: C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\lib.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\metrics.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\layer.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\layer\filtered.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\otel_context.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\span_ext.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\stack.rs
+
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\lib.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\metrics.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\layer.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\layer\filtered.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\otel_context.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\span_ext.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tracing-opentelemetry-0.32.1\src\stack.rs:
+
+# env-dep:CARGO_PKG_VERSION=0.32.1

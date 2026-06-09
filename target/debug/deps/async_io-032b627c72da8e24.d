@@ -1,0 +1,10 @@
+C:\Users\wish3\Documents\Claude\Projects\riven-music\riven-backend\target\debug\deps\async_io-032b627c72da8e24.d: C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\lib.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\driver.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\reactor.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\os.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\os\windows.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\reactor\windows.rs
+
+C:\Users\wish3\Documents\Claude\Projects\riven-music\riven-backend\target\debug\deps\libasync_io-032b627c72da8e24.rmeta: C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\lib.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\driver.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\reactor.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\os.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\os\windows.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\reactor\windows.rs
+
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\lib.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\driver.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\reactor.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\os.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\os\windows.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\async-io-2.6.0\src\reactor\windows.rs:

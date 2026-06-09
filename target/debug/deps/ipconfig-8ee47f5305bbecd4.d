@@ -1,0 +1,10 @@
+C:\Users\wish3\Documents\Claude\Projects\riven-music\riven-backend\target\debug\deps\ipconfig-8ee47f5305bbecd4.d: C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\lib.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\adapter.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\bindings\mod.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\bindings\win64.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\computer.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\error.rs
+
+C:\Users\wish3\Documents\Claude\Projects\riven-music\riven-backend\target\debug\deps\libipconfig-8ee47f5305bbecd4.rmeta: C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\lib.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\adapter.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\bindings\mod.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\bindings\win64.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\computer.rs C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\error.rs
+
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\lib.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\adapter.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\bindings\mod.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\bindings\win64.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\computer.rs:
+C:\Users\wish3\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.4\src\error.rs:
